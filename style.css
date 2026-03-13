@@ -1,0 +1,117 @@
+body {
+    background: linear-gradient(120deg, #0f2027, #203a43, #23404d);
+
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-weight: bolder;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+}
+
+#card1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#card2 {
+    min-height: 13rem;
+    width: 40rem;
+    background-color: white;
+    border-radius: 22.5px;
+    border: 2px solid black;
+}
+
+#card3 {
+    min-height: 13rem;
+    width: 40rem;
+    background-color: white;
+    border-radius: 22.5px;
+    border: 2px solid black;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-weight: bolder;
+}
+
+h2 {
+    text-align: center;
+    color: darkblue;
+    font-weight: bolder;
+}
+
+#search {
+    text-align: center;
+    height: 30px;
+    width: 400px;
+    margin-left: 4.5rem;
+    border: 2px solid rgb(12, 153, 172);
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#btn {
+    height: 35px;
+    width: 120px;
+    margin-left: 1rem;
+    border: 2px solid rgb(211, 226, 228);
+    border-radius: 6px;
+    background: orangered;
+    color: white;
+    font-weight: lighter;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btn:hover {
+    background: rgb(190, 60, 13);
+}
+
+#div1 {
+    font-size: 23px;
+    color: rgb(177, 16, 65);
+    font-weight: lighter;
+    margin-top: 3.5rem;
+    margin-left: 4rem;
+}
+#card4 {
+    min-height: 10rem;
+    width: 82rem;
+    background-color: white;
+    border-radius: 22.5px;
+    border: 2px solid black;
+    margin-top: 2rem;
+    margin-left: 5rem;
+    overflow: auto;
+}
+#card4 div {
+    font-size: 25px;
+    color: rgb(201, 17, 72);
+    font-weight: bolder;
+    margin-top: 1rem;
+    margin-left: 4rem;
+}
+#card5{
+    min-height: 4rem;
+    width: 70rem;
+    background: #203a43;
+    justify-content: center;
+    align-items: center;
+    border-radius: 22.5px;
+    border: 2px solid black;
+}
+.card{
+    color: whitesmoke;
+    font-size: 14px;
+    text-align: center;
+    width: fit-content;
+    height: fit-content;
+}
